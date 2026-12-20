@@ -3,7 +3,7 @@
 
 package:
   name: r-eddington
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 417bc5d81b9c5ca66deeb2a82142cf45f2b2684a4253aab51f74af5ddf1d999e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
